@@ -1,0 +1,108 @@
+<!-- <header class="w-full h-[97px] border-b-[1px] border-black/20 bg-white fixed top-0 left-0 z-50">
+    <div class="max-w-[1440px] mx-auto px-4 h-full flex items-center justify-between  sm:px-6 lg:px-24">
+        <div class="flex shrink-0">
+            <img src="/images/companylogo.png" alt="Company Logo" class="h-[42px] w-[212px] top-[27px] left-[101px]" />
+        </div>
+        <nav class="hidden lg:flex items-center gap-6 h-[46px]">
+            @for(link of navLinks; track $index; let idx=$index) {
+                <a
+                    
+                    class="font-graphik text-gray-800/80 hover:text-blue-400/100 font-medium text-[16px] leading-[22px] transition-colors duration-200"
+                    >{{link}}</a
+                > 
+            }
+
+            <div class="relative group">
+                <button class="flex items-center gap-1.5 text-gray-800/80 hover:text-blue-400 font-graphik font-medium text-[16px] leading-[22px] transition-colors duration-200 focus:outline-none">
+                    <span>ENG</span>
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>            
+            <div class="h-[38px] border-l-[1px] border-neutral-800 opacity-30"></div>
+        </nav>
+        <div class="hidden lg:flex items-center gap-4">
+            <button
+                class="flex items-center justify-center w-[96px] h-[46px] px-6 py-3.5 border rounded-full gap-2.5">
+                Login
+            </button>
+            <button
+                class="flex items-center justify-center w-[176px] h-[46px] px-6 py-3.5 border rounded-full gap-2.5 bg-[#0051CE] text-white"
+            >
+                Order Address
+            </button>
+        </div>
+    </div>
+</header> -->
+<header class="w-full border-b border-black/20 bg-white fixed top-0 left-0 z-50">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-16 h-[80px] flex items-center justify-between">
+        <div class="flex items-center shrink-0">
+            <img src="/images/companylogo.png" alt="Ecommune" class="h-[38px] sm:h-[42px] w-auto"/>
+        </div>
+        <nav class="hidden lg:flex items-center gap-6">
+            @for(link of navLinks; track $index; let idx=$index) {
+                <a
+                    class="font-graphik text-gray-800/80 hover:text-blue-400 font-medium text-[16px] leading-[22px] tranition-colors duration-200"
+                    >{{ link }}</a>
+            }
+            <div class="relative group">
+                <button 
+                    class="flex items-center gap-1.5 text-gray-800/80 hover:text-blue-400 font-medium text-[16px] leading-[22px] transition-colors duration-200 focus:outline-none">
+                    <span>ENG</span>
+                    <svg
+            class="w-4 h-4"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0-1.414z"
+              clip-rule="evenodd"
+            />
+          </svg>
+                </button>
+            </div>
+            <div class="h-[38px] border-l border-neutral-800/30"></div>
+        </nav>
+        <!-- Desktop Buttons -->
+         <div class="hidden lg:flex items-center gap-4">
+            <button class="flex items-center justify-center px-6 py-2 border rounded-full text-sm font-medium hover:bg-gray-100 transition">
+                Login
+            </button>
+            <button class="flex items-center justify-center px-6 py-2 border rounded-full bg-[#0051CE] text-white text-sm font-medium hover:bg-blue-700 transition">
+                Order Address
+            </button>
+         </div>
+         <!-- Mobile Menu Button (Hamburger) -->
+          <button id="menu-toggle" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition" (click)="toggleMobileMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+    </div>
+    <!-- Mobile Dropdown Menu -->
+     <div id="mobile-menu" class="lg:hidden flex flex-col gap-4 px-6 pb-6 bg-white border-t border-gray-200"
+     [ngClass]="menuOpen ? 'max-h-screen opacity-100 py-4' : 'max-h-0 opacity-0 overflow-hidden'">
+        @for(link of navLinks; track $index; let idx=$index){
+            <a
+        class="font-graphik text-gray-800 hover:text-[#0051CE] font-medium text-base transition-colors duration-200"
+      >{{ link }}</a>
+        }
+        <div class="flex flex-col gap-3 pt-3 border-t border-gray-200">
+      <button
+        class="w-full py-2 border rounded-full text-sm font-medium hover:bg-gray-100 transition"
+      >
+        Login
+      </button>
+      <button
+        class="w-full py-2 border rounded-full bg-[#0051CE] text-white text-sm font-medium hover:bg-blue-700 transition"
+      >
+        Order Address
+      </button>
+    </div>
+    </div>
+
+</header>

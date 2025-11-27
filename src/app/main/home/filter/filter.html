@@ -1,0 +1,9 @@
+<div class="filter-container">
+    <span>Filter: </span>
+    <input type="radio" name="filter" value="all" [(ngModel)]="selectedFilterRadioButton" (change)="selectedFilterChanged"/>
+    <span>All{{'('+all+')'}}</span>
+    <input type="radio" name="filter" value="liked" [(ngModel)]="selectedFilterRadioButton" (change)="selectedFilterChanged" />
+    <span>LIKED{{'('+liked+')'}}</span>
+    <input type="radio" name="filter" value="disliked" [(ngModel)]="selectedFilterRadioButton" (change)="selectedFilterChanged"/>
+    <span>DISLIKED{{'('+disliked+')'}}</span>
+</div>

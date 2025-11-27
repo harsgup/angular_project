@@ -7,7 +7,7 @@
 <!-- * * * * * * * to get started with your project! * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<style>
+<!-- <style>
   :host {
     --bright-blue: oklch(51.01% 0.274 263.83);
     --electric-violet: oklch(53.18% 0.28 296.97);
@@ -328,7 +328,7 @@
       </div>
     </div>
   </div>
-</main>
+</main> -->
 
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
@@ -339,4 +339,85 @@
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
 
-<router-outlet />
+
+<!-- <router-outlet /> -->
+ <!-- 
+  This is a great test for Tailwind.
+  We will replace all the default boilerplate with this.
+-->
+
+<!-- 
+  Main container:
+  - bg-gray-900: Dark gray background
+  - text-white: Default text color is white
+  - min-h-screen: Take up at least the full height of the screen
+  - flex, flex-col, items-center, justify-center: Center everything vertically and horizontally
+  - p-8: Add some padding
+  - font-sans: Use the 'Inter' sans-serif font
+-->
+<!-- <div class="bg-gray-900 text-white min-h-screen flex flex-col items-center justify-center p-8 font-sans"> -->
+  
+  <!-- 
+    The Headline:
+    - text-4xl: Starts as a large text size
+    - md:text-6xl: On medium screens and up, make it HUGE (tests responsive classes)
+    - font-extrabold: Make the font extra bold
+    - text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500: A fancy gradient text effect
+    - animate-pulse: A gentle pulsing animation (tests animations)
+  -->
+  <!-- <h1 class="
+    text-4xl                
+    md:text-6xl             
+    font-extrabold          
+    text-transparent        
+    bg-clip-text            
+    bg-gradient-to-r        
+    from-cyan-400           
+    to-blue-500             
+    animate-pulse           
+  ">
+    Tailwind is Working!
+  </h1> -->
+
+  <!-- 
+    The Sub-headline:
+    - mt-6: Margin-top to add space
+    - text-lg: Large text
+    - text-gray-300: Light gray color
+    - hover:text-cyan-300: On hover, text becomes bright cyan (tests hover states)
+    - hover:scale-105: On hover, scale it up (tests transforms)
+    - transition-all: Smoothly animate all changes
+    - cursor-pointer: Show a hand cursor on hover
+  -->
+  <!-- <p class="
+    mt-6                    
+    text-lg                 
+    text-gray-300           
+    hover:text-cyan-300     
+    hover:scale-105         
+    transition-all          
+    duration-300            
+    ease-in-out             
+    cursor-pointer          
+  ">
+    Hover over me to check transitions and hover states.
+  </p>
+
+</div> -->
+
+<!-- 
+  IMPORTANT!
+  You must keep the <router-outlet> at the bottom.
+  This is where Angular will load your other pages.
+-->
+<app-header></app-header>
+<main class="flex flex-col pt-20 min-h-screen bg-gray-50">
+  <!-- <app-benefits></app-benefits> -->
+  <app-home></app-home>
+
+  <router-outlet></router-outlet>
+  <!-- <router-outlet></router-outlet> -->
+</main>
+
+<app-footer></app-footer>
+

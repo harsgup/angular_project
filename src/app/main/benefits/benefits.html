@@ -1,0 +1,14 @@
+<div class="flex items-center w-full max-w-md rounded-lg shadow-lg overflow-hidden my-4 mx-auto border border-gray-300 bg-white">
+    <input 
+        type="search"
+        [(ngModel)]="searchText"
+        placeholder="Search anything...."
+        class="flex-grow p-3 border-none outline-none text-gray-700"/>
+    
+    <button class="p-3 bg-[#e1be30] text-white font-semibold hover:bg-[#776006] transition-colors duration-200" (click)="performSearch()">
+        Search
+    </button></div>
+    @if(searchText) {
+        <p><strong>Search results for: </strong>{{ searchText }}</p>
+    }
+

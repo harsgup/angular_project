@@ -1,0 +1,41 @@
+<!-- <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center">
+@for(i of [1,2,3,4,5,6];track $index){
+<div class="w-[300px] h-[500px] my-5 p-2 border border-gray-400 rounded-lg bg-gray-50">
+    <h1 class="text-3xl font-bold mb-2">Welcome to {{ product.productName }}</h1>
+    <img [src]="product.pImage" alt="{{ product.productName }}" class="sm-[50px] w-auto h-10 object-cover mb-2 rounded"/>
+    <h2 class="text-xl font-semibold mb-2">{{ product.productTagline }}</h2>
+    <p class="text-gray-700 mb-2">{{ product.productDescription }}</p>
+    <div class="text-lg font-medium mb-2">
+        Price: 
+        <span class="line-through text-red-500 mr-2">₹{{ product.productPrice }}</span>
+        <span class="text-green-600">{{ discountedPrice().toFixed(2)+'('+product.discountPercentage+"%"+' off)'}}</span>
+    </div>
+    <div class="flex justify-center  text-red-400" [ngStyle]="{fontWeight:'bold', color: product.inStock > 0 ? 'Green' :'Red'}">{{product.inStock > 0 ? 'Only ' + product.inStock + " items left " : "Not in stock"}}</div>
+    <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition" [disabled] = "product.inStock === 0" (click)="buyNow()">
+        Buy Now
+    </button>
+    <div class=" space-x-10 my-4" >
+    <input (input)="changeName($event)" placeholder="enter something" class="mx-0 rounded-full bg-green-600 w-[208px] h-10 p-2 text-center text-white" />
+    <div class="text-gray-800 mb-4 font-medium">Hello, {{ name }}</div>
+    <div class="flex flex-row m-5">
+        <button class="bg-purple-300 w-6 border border-teal-500 rounded-full" (click)="decrement()" >-</button>
+        <div class="text-center my-2 px-10">{{ counter }}</div>
+        <button class="bg-purple-300 w-6 border-teal-500 rounded-full" (click)="increment()" >+</button>
+    </div>
+    </div>
+</div>
+}</div>
+
+<div class="banner-section">
+    <app-banner></app-banner>
+</div> -->
+
+<!-- @for(userName of [user1, user2]; track $index) { -->
+ <app-search></app-search>
+ <app-filter [all]="totalLikes" [liked]="likesCount()" [disliked]="8" ></app-filter>
+ <div class="grid grid-rows-1 lg:grid-cols-3 md:grid-cols-2 m-4 gap-3">
+    @for(user of users; track $index) {
+    <app-banner [userName]="user" ></app-banner>
+    }
+</div>
+<!-- } -->
